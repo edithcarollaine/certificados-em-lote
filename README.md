@@ -1,3 +1,5 @@
+> Este projeto foi movido para [automacoes-python](https://github.com/edithcarollaine/automacoes-python).
+
 # Certificado Automatizado
 
 Este projeto consiste em criar certificados de forma automatizada a partir de planilhas do excel, utilizando linguagem Python.
